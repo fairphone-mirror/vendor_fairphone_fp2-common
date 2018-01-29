@@ -13,6 +13,9 @@
 # limitations under the License.
 #
 
+# Fairphone Common framework
+$(call inherit-product, vendor/fairphone/frameworks/common/common.mk)
+
 CURRENT_DIR_ABS := $(dir $(abspath $(lastword "$(MAKEFILE_LIST)")))
 CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 
