@@ -13,6 +13,10 @@
 # limitations under the License.
 #
 
+
+PRODUCT_PACKAGES += \
+	Updater
+
 # Inherit some common AOSP stuff
 $(warning Pulling in AOSP config)
 $(call inherit-product, vendor/aosp/common.mk)
