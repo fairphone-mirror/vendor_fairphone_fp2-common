@@ -27,6 +27,9 @@ PRODUCT_PACKAGES += \
 	FairphoneLauncher3 \
 	Updater
 
+# Include crash reporting service and client
+$(call inherit-product-if-exists, vendor/fairphone/hiccup/hiccup.mk)
+
 PRODUCT_PROPERTY_OVERRIDES += \
      ro.com.google.clientidbase=android-fairphone
 
