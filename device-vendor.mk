@@ -14,9 +14,20 @@
 #
 
 
+# AOSP
+PRODUCT_PACKAGES := \
+	Calculator \
+	Calendar \
+	Email \
+	LiveWallpapersPicker \
+	QuickSearchBox \
+
+# Fairphone
 PRODUCT_PACKAGES += \
 	Updater
 
+
 # Inherit some common AOSP stuff
+# TODO Remove
 $(warning Pulling in AOSP config)
 $(call inherit-product, vendor/aosp/common.mk)
