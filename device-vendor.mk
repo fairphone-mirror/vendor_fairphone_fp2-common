@@ -26,6 +26,8 @@ PRODUCT_PACKAGES := \
 PRODUCT_PACKAGES += \
 	Updater
 
+PRODUCT_PROPERTY_OVERRIDES += \
+     ro.com.google.clientidbase=android-fairphone
 
 # Inherit some common AOSP stuff
 # TODO Remove
