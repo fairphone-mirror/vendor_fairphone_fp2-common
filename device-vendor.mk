@@ -24,6 +24,7 @@ PRODUCT_PACKAGES := \
 
 # Fairphone
 PRODUCT_PACKAGES += \
+	FairphoneLauncher3 \
 	Updater
 
 PRODUCT_PROPERTY_OVERRIDES += \
