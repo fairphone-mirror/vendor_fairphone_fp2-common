@@ -30,6 +30,10 @@ PRODUCT_PACKAGES += \
 # Include crash reporting service and client
 $(call inherit-product-if-exists, vendor/fairphone/hiccup/hiccup.mk)
 
+# SELinux policy variable definitions
+BOARD_SEPOLICY_DIRS += \
+	vendor/fairphone/fp2-common/sepolicy
+
 PRODUCT_PROPERTY_OVERRIDES += \
      ro.com.google.clientidbase=android-fairphone
 
