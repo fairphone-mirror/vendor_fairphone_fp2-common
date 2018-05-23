@@ -16,3 +16,7 @@
 
 PRODUCT_PACKAGES += \
 	Updater
+
+# SELinux policy variable definitions
+BOARD_SEPOLICY_DIRS += \
+	vendor/fairphone/fp2-common/sepolicy
