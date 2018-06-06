@@ -43,9 +43,11 @@ PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
 
 PRODUCT_PACKAGES += \
+	CameraSwapInfo \
 	FairphoneCheckup \
 	FairphoneLauncher3QuickStep \
 	FairphoneSettings \
+	ModuleDetect \
 	ProgrammableButton \
 	ProximitySensorTools \
 	Updater
