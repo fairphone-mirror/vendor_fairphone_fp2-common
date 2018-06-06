@@ -39,6 +39,7 @@ PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
 
 PRODUCT_PACKAGES += \
+	FairphoneCheckup \
 	Updater
 
 # SELinux policy variable definitions
