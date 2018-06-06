@@ -25,6 +25,7 @@ PRODUCT_PACKAGES := \
 # Fairphone
 PRODUCT_PACKAGES += \
 	CameraSwapInfo \
+	FairphoneCheckup \
 	FairphoneLauncher3 \
 	ModuleDetect \
 	Updater
