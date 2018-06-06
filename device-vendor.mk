@@ -24,7 +24,9 @@ PRODUCT_PACKAGES := \
 
 # Fairphone
 PRODUCT_PACKAGES += \
+	CameraSwapInfo \
 	FairphoneLauncher3 \
+	ModuleDetect \
 	Updater
 
 # Include crash reporting service and client
