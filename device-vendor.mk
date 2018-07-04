@@ -22,6 +22,13 @@ PRODUCT_PACKAGE_OVERLAYS += \
 DEVICE_PACKAGE_OVERLAYS += \
 	vendor/fairphone/fp2-common/overlay
 
+# Ringtones
+PRODUCT_COPY_FILES += \
+	vendor/fairphone/media/ringtones/Sunbeam.mp3:system/media/audio/ringtones/Fairphone.mp3 \
+	vendor/fairphone/media/ringtones/Fiesta.mp3:system/media/audio/ringtones/Fiesta.mp3
+
+PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Fairphone.mp3
+
 PRODUCT_PACKAGES += \
 	WallpaperPicker
 
