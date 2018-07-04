@@ -33,6 +33,13 @@ PRODUCT_PACKAGES += \
 # Include crash reporting service and client
 $(call inherit-product-if-exists, vendor/fairphone/hiccup/hiccup.mk)
 
+# Ringtones
+PRODUCT_COPY_FILES += \
+	vendor/fairphone/media/ringtones/Sunbeam.mp3:system/media/audio/ringtones/Fairphone.mp3 \
+	vendor/fairphone/media/ringtones/Fiesta.mp3:system/media/audio/ringtones/Fiesta.mp3
+
+PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Fairphone.mp3
+
 # SELinux policy variable definitions
 BOARD_SEPOLICY_DIRS += \
 	vendor/fairphone/fp2-common/sepolicy
