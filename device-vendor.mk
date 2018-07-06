@@ -47,6 +47,12 @@ BOARD_SEPOLICY_DIRS += \
 PRODUCT_PROPERTY_OVERRIDES += \
      ro.com.google.clientidbase=android-fairphone
 
+PRODUCT_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
+DEVICE_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
 # Inherit some common AOSP stuff
 # TODO Remove
 $(warning Pulling in AOSP config)
