@@ -16,5 +16,11 @@
 CURRENT_DIR_ABS := $(dir $(abspath $(lastword "$(MAKEFILE_LIST)")))
 CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 
+PRODUCT_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
+DEVICE_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
 PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
