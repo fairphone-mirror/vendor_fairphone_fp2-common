@@ -29,6 +29,7 @@ PRODUCT_PACKAGES += \
 	FairphoneLauncher3 \
 	ModuleDetect \
 	ProgrammableButton \
+	ProximitySensorTools \
 	Updater
 
 # Include crash reporting service and client
