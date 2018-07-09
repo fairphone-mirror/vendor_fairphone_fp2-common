@@ -28,6 +28,7 @@ PRODUCT_PACKAGES += \
 	FairphoneCheckup \
 	FairphoneLauncher3 \
 	ModuleDetect \
+	ProgrammableButton \
 	Updater
 
 # Include crash reporting service and client
