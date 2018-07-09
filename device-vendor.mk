@@ -41,6 +41,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
 	FairphoneCheckup \
 	FairphoneSettings \
+	ProgrammableButton \
 	ProximitySensorTools \
 	Updater
 
