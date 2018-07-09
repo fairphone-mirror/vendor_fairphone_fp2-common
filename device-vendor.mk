@@ -40,6 +40,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
 	FairphoneCheckup \
+	ProximitySensorTools \
 	Updater
 
 # SELinux policy variable definitions
