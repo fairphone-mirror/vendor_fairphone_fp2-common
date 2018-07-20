@@ -51,6 +51,29 @@ PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Fairphone.mp3
 BOARD_SEPOLICY_DIRS += \
 	vendor/fairphone/fp2-common/sepolicy
 
+# Build and configure alternative su binary
+# Allows for superuser access for apps on userdebug
+FP2_USE_APPOPS_SU = true
+
+ifeq ($(FP2_USE_APPOPS_SU), true)
+
+# Configure level of superuser access
+# 0 = disabled
+# 1 = Apps only
+# 2 = ADB only
+# 3 = Apps and ADB
+PRODUCT_PROPERTY_OVERRIDES += \
+	persist.sys.root_access=0
+
+# Updated file system permissions for alternative su binary
+TARGET_ANDROID_FILESYSTEM_CONFIG_H := vendor/fairphone/fp2-common/fs_config/android_filesystem_config.h
+
+# Include updated file system permissions
+PRODUCT_PACKAGES += \
+	fs_config_files
+
+endif
+
 PRODUCT_PROPERTY_OVERRIDES += \
      ro.com.google.clientidbase=android-fairphone
 
