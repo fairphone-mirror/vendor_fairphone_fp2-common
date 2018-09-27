@@ -19,6 +19,7 @@ PRODUCT_PACKAGES := \
 	Calculator \
 	Calendar \
 	Email \
+	Exchange2 \
 	LiveWallpapersPicker \
 	QuickSearchBox \
 
