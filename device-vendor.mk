@@ -36,6 +36,10 @@ PRODUCT_PACKAGES += \
 # Include crash reporting service and client
 $(call inherit-product-if-exists, vendor/fairphone/hiccup/hiccup.mk)
 
+# Boot animation
+PRODUCT_COPY_FILES += \
+    vendor/fairphone/media/bootanimation/fp2.zip:system/media/bootanimation.zip
+
 # Ringtones
 PRODUCT_COPY_FILES += \
 	vendor/fairphone/media/ringtones/Sunbeam.mp3:system/media/audio/ringtones/Fairphone.mp3 \
