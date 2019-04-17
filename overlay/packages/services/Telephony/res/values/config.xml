@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone app resources that may need to be customized
+     for different hardware or product builds. -->
+<resources>
+    <!-- If false, removes the X-Divert option from Call Settings -->
+    <bool name="config_xdivert_enable">false</bool>
+</resources>
