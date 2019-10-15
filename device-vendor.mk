@@ -28,6 +28,7 @@ PRODUCT_PACKAGES += \
 	CameraSwapInfo \
 	FairphoneCheckup \
 	FairphoneLauncher3 \
+	FairphoneSettings \
 	ModuleDetect \
 	ProgrammableButton \
 	ProximitySensorTools \
