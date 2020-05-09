@@ -22,5 +22,8 @@ PRODUCT_PACKAGE_OVERLAYS += \
 DEVICE_PACKAGE_OVERLAYS += \
 	vendor/fairphone/fp2-common/overlay
 
+PRODUCT_PACKAGES += \
+	WallpaperPicker
+
 PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
