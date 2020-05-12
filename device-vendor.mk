@@ -13,6 +13,8 @@
 # limitations under the License.
 #
 
+CURRENT_DIR_ABS := $(dir $(abspath $(lastword "$(MAKEFILE_LIST)")))
+CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 
 PRODUCT_PACKAGES += \
 	Updater
@@ -20,3 +22,6 @@ PRODUCT_PACKAGES += \
 # SELinux policy variable definitions
 BOARD_SEPOLICY_DIRS += \
 	vendor/fairphone/fp2-common/sepolicy
+
+PRODUCT_COPY_FILES += \
+	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
