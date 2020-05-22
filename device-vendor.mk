@@ -16,12 +16,28 @@
 CURRENT_DIR_ABS := $(dir $(abspath $(lastword "$(MAKEFILE_LIST)")))
 CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 
+PRODUCT_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
+DEVICE_PACKAGE_OVERLAYS += \
+	vendor/fairphone/fp2-common/overlay
+
+# Ringtones
+PRODUCT_COPY_FILES += \
+	vendor/fairphone/media/ringtones/Sunbeam.mp3:system/media/audio/ringtones/Fairphone.mp3 \
+	vendor/fairphone/media/ringtones/Fiesta.mp3:system/media/audio/ringtones/Fiesta.mp3
+
+PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Fairphone.mp3
+
+PRODUCT_PACKAGES += \
+	WallpaperPicker
+
+PRODUCT_COPY_FILES += \
+	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
+
 PRODUCT_PACKAGES += \
 	Updater
 
 # SELinux policy variable definitions
 BOARD_SEPOLICY_DIRS += \
 	vendor/fairphone/fp2-common/sepolicy
-
-PRODUCT_COPY_FILES += \
-	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
