@@ -32,5 +32,9 @@ PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Fairphone.mp3
 PRODUCT_PACKAGES += \
 	WallpaperPicker
 
+# Default permission grant exceptions
+PRODUCT_COPY_FILES += \
+	$(CURRENT_DIR_REL)/etc/default-permissions/default-permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default-permissions/default-permissions.xml
+
 PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
