@@ -13,6 +13,9 @@
 # limitations under the License.
 #
 
+# Fairphone Common framework
+$(call inherit-product, vendor/fairphone/frameworks/common/common.mk)
+
 CURRENT_DIR_ABS := $(dir $(abspath $(lastword "$(MAKEFILE_LIST)")))
 CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 
@@ -38,3 +41,15 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_COPY_FILES += \
 	$(CURRENT_DIR_REL)/etc/permissions/privapp-permissions-fairphone.xml:system/etc/permissions/privapp-permissions-fairphone.xml
+
+PRODUCT_PACKAGES += \
+	FairphoneCheckup \
+	FairphoneLauncher3 \
+	FairphoneSettings \
+	ProgrammableButton \
+	ProximitySensorTools \
+	Updater
+
+# SELinux policy variable definitions
+BOARD_SEPOLICY_DIRS += \
+	vendor/fairphone/fp2-common/sepolicy

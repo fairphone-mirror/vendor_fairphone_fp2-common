@@ -1,0 +1,3 @@
+# Assign priv_app domain to Updater when it's signed with the platform keys
+# Required for RecoverySystem interaction on Android 7
+user=_app seinfo=platform name=com.fairphone.updater domain=priv_app type=app_data_file levelFrom=user
