@@ -44,7 +44,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
 	FairphoneCheckup \
-	FairphoneLauncher3 \
+	FairphoneLauncher3QuickStep \
 	FairphoneSettings \
 	ProgrammableButton \
 	ProximitySensorTools \
