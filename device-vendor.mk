@@ -53,3 +53,7 @@ PRODUCT_PACKAGES += \
 # SELinux policy variable definitions
 BOARD_SEPOLICY_DIRS += \
 	vendor/fairphone/fp2-common/sepolicy
+
+# Overlay for FairphoneLauncher3QuickStep
+PRODUCT_PACKAGE_OVERLAYS += \
+	vendor/fairphone/apps/Launcher/quickstep/overlay
