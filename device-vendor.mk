@@ -22,9 +22,6 @@ CURRENT_DIR_REL := $(patsubst %/,%,$(patsubst $(CURDIR)/%,%,$(CURRENT_DIR_ABS)))
 PRODUCT_PACKAGE_OVERLAYS += \
 	vendor/fairphone/fp2-common/overlay
 
-DEVICE_PACKAGE_OVERLAYS += \
-	vendor/fairphone/fp2-common/overlay
-
 # Ringtones
 PRODUCT_COPY_FILES += \
 	vendor/fairphone/media/ringtones/Sunbeam.mp3:system/media/audio/ringtones/Fairphone.mp3 \
