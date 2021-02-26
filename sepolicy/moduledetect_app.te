@@ -1,0 +1,9 @@
+type moduledetect_app, domain;
+
+app_domain(moduledetect_app)
+
+allow moduledetect_app activity_service:service_manager find;
+
+# Allow reading name of camera driver from /sys/class/video4linux
+r_dir_file(moduledetect_app, sysfs)
+r_dir_file(moduledetect_app, sysfs_graphics)
